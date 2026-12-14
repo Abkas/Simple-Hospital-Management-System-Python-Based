@@ -1,3 +1,10 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset=".github/readme/phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/wide-still.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/phone.svg">
+  <img src=".github/readme/wide.svg" width="100%" alt="Hospital management: Doctors, patients and discharge, in plain Python">
+</picture>
+
 # Hospital Management System in Python
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
